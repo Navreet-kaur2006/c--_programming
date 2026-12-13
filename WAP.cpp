@@ -5,7 +5,8 @@ int main()
 {
     string name;
     cout<<"May i Know your name please: ";
-    cin>>name;
+    //cin>>name;  //read single name
+    getline(cin,name);// read names more than one word
     cout<<"hello "<<name;
 
     return 0;
