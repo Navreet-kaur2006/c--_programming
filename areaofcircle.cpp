@@ -30,10 +30,18 @@ int main(){
     */
 
     //distance finding
-    float distance,time,speed;
+    /* float distance,time,speed;
     cout<<"enter time and speed:";
     cin>>time>>speed;
     distance=time*speed;
     cout<<"distance is:"<<distance;
+    */
+
+    //simple interest calculate
+    float p,r,t,si;
+    cout<<"enter principal , rate of interest and time:";
+    cin>>p>>r>>t;
+    si=(p*r*t)/100;
+    cout<<"the simple interest is: "<<si;
     return 0;
 }
