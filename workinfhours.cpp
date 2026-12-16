@@ -12,7 +12,9 @@ int main(){
     }
         */
 
-    int age;
+
+// young or not young
+   /* int age;
     cout<<"enter age:";
     cin>>age;
     if(age>=12 && age<=40){
@@ -20,6 +22,17 @@ int main(){
     }
     else{
         cout<<"not young";
+    }   */
+
+//offer eligibility
+    int age;
+    cout<<"enter age:";
+    cin>>age;
+    if(age<12 || age>50){
+        cout<<"Eligible";
+    }
+    else{
+        cout<<"not eligible";
     }
     return 0;
 }
