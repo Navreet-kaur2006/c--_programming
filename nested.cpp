@@ -20,7 +20,7 @@ int main(){
      */
 
 //to check nature of quadratic equation
-int a,b,c,d,r1,r2;
+/* int a,b,c,d,r1,r2;
 cout<<"enter a,b and c:";
 cin>>a>>b>>c;
 
@@ -38,6 +38,28 @@ else{
     }
     else{
         cout<<"imaginary";
+    }
+}
+*/
+
+
+//grades of students
+int m1,m2,m3,total;
+float avg;
+cout<<"enter m1,m2 and m3:";
+cin>>m1>>m2>>m3;
+total=m1+m2+m3;
+avg=total/3;
+
+if(avg>=60){
+    cout<<"Grade A";
+}
+else{
+    if(avg>=35 && avg<=60){
+        cout<<"Grade B";
+    }
+    else{
+        cout<<"Grade C";
     }
 }
 return 0;
