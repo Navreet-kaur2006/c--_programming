@@ -1,0 +1,44 @@
+//max of three no.
+#include<iostream>
+#include<math.h>                 //for quad.equation
+using namespace std;
+int main(){
+    /*  int a,b,c;
+    cout<<"enter a,b and c:";
+    cin>>a>>b>>c;
+    if(a>b && a>c){
+        cout<<a<<"is greater";
+    }
+    else{
+        if(b>a && b>c){                          //elseif can also be used here
+            cout<<b<<"is greater";
+        }
+        else{
+            cout<<c<<" is greater";
+        }
+    }
+     */
+
+//to check nature of quadratic equation
+int a,b,c,d,r1,r2;
+cout<<"enter a,b and c:";
+cin>>a>>b>>c;
+
+d=b*b-4*a*c;
+
+if(d==0){
+    r1=-b/(2*a);
+    cout<<"roots are real and equal"<<r1;
+}
+else{
+    if(d>0){
+        r1=(-b+sqrt(d)/(2*a));
+        r2=(-b-sqrt(d)/(2*a));
+        cout<<"roots are real and unequal"<<r1<<" "<<r2;
+    }
+    else{
+        cout<<"imaginary";
+    }
+}
+return 0;
+}
