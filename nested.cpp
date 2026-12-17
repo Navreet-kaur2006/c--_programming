@@ -44,7 +44,7 @@ else{
 
 
 //grades of students
-int m1,m2,m3,total;
+/* int m1,m2,m3,total;
 float avg;
 cout<<"enter m1,m2 and m3:";
 cin>>m1>>m2>>m3;
@@ -62,5 +62,28 @@ else{
         cout<<"Grade C";
     }
 }
+    */
+
+
+// calculate discount
+float bill,disamount;
+cout<<"enter bill amount:";
+cin>>bill;
+
+if(bill>=5000){
+    disamount=bill-bill*20/100.0;
+    cout<<"amount to pay is:"<<disamount;
+}
+else{
+    if(bill>=2000 && bill<5000){
+        disamount=bill-bill*10/100.0;
+        cout<<"amount to pay is:"<<disamount;
+    }
+    else{
+        disamount=bill-bill*5/100.0;
+        cout<<"amount to pay is:"<<disamount;
+    }
+}
+
 return 0;
 }
