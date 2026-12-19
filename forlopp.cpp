@@ -10,13 +10,13 @@ int main(){
         */
 
     //WAP for sum of numbers
-   int n,i,sum=0;
+   /*int n,i,sum=0;
     cout<<"enter n:";
     cin>>n;
     for(i=1;i<=n;i++){
        cout<<sum<<endl;
         sum=sum+i;
-    }
+    }  */
    
         
 
@@ -31,5 +31,17 @@ int main(){
     }
     cout<<fact;
     */
+
+    //to find factors of a number
+   int n,i,factor;
+   cout<<"enter n:";
+   cin>>n;
+   for(i=1;i<=n;i++){
+    if(n%i==0){
+    cout<<"factors of "<<n<<"are:"<<i<<endl;
+    }
+
+   }
+
     return 0;
 }
