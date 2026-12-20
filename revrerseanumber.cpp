@@ -15,7 +15,7 @@ int main(){
     */
 
    // WAP to reverse a number
-    int n,r,rev=0,m;
+   /* int n,r,rev=0,m;
     cout<<"enter n:";
     cin>>n;
     m=n;
@@ -26,5 +26,23 @@ int main(){
 
     }
     cout<<"reverse of "<<m<<" is:"<<rev;
+    */
+
+    //check a word is a palindrome or not
+    int n,r,m,rev=0;
+    cout<<"enter n:";
+    cin>>n;
+    m=n;
+    while(n>0){
+        r=n%10;
+        n=n/10;
+        rev=rev*10+r;
+        }
+        if(m==rev){
+            cout<<m<<" is a palinrome";
+        }
+        else{
+            cout<<m<<" is not a palindrome";
+        }
     return 0;
 }
