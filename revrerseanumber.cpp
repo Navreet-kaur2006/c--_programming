@@ -1,7 +1,8 @@
+//display digits of a number
 #include<iostream>
 using namespace std;
 int main(){
-    int n,r;
+   /* int n,r;
     cout<<"enter n:";
     cin>>n;
 
@@ -11,5 +12,19 @@ int main(){
     
     cout<<r;
     }
+    */
+
+   // WAP to reverse a number
+    int n,r,rev=0,m;
+    cout<<"enter n:";
+    cin>>n;
+    m=n;
+    while(n>0){
+        r=n%10;
+        n=n/10;
+        rev=rev*10+r;
+
+    }
+    cout<<"reverse of "<<m<<" is:"<<rev;
     return 0;
 }
