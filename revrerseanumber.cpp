@@ -14,6 +14,19 @@ int main(){
     }
     */
 
+
+    //sum of digits of a number
+    /*int n,r,sum=0;
+    cout<<"enter n:";
+    cin>>n;
+    while(n>0){
+        r=n%10;
+        n=n/10;
+        sum=sum+r;
+    }
+    cout<<sum;     */
+
+
    // WAP to reverse a number
    /* int n,r,rev=0,m;
     cout<<"enter n:";
@@ -44,5 +57,7 @@ int main(){
         else{
             cout<<m<<" is not a palindrome";
         }
+
+
     return 0;
 }
