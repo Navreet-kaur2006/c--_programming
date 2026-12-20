@@ -42,7 +42,7 @@ int main(){
     */
 
     //check a word is a palindrome or not
-    int n,r,m,rev=0;
+   /* int n,r,m,rev=0;
     cout<<"enter n:";
     cin>>n;
     m=n;
@@ -57,7 +57,22 @@ int main(){
         else{
             cout<<m<<" is not a palindrome";
         }
+            */
 
 
+//WAP to find GCD of 2 numbers
+int a,b;
+cout<<"enter a and b:";
+cin>>a>>b;
+
+while(a!=b){
+    if(a>b){
+    a=a-b;
+    }
+    else if(b>a){
+    b=b-a;
+    }
+}
+   cout<<"GCD for two numbers is:"<<a;
     return 0;
 }
