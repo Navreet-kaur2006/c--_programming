@@ -17,5 +17,11 @@ for(int x:a){                       //modern feature of cpp version 11
         cout<<x<<endl;
     }
         */
+
+    // for char data type
+    char a[4]={'A',66,'C',68};
+    for(auto x:a){
+        cout<<x<<endl;
+    }
     return 0;
 }
