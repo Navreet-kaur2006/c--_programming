@@ -25,7 +25,7 @@ int main(){
 
     //minimum element of an array
     int arr[7]={4,8,6,9,5,2,7};
-    int min=arr[0];
+    int min=arr[0];        
 
     for(int i=1;i<7;i++){
         if(arr[i]<min){

@@ -28,19 +28,20 @@ int a[10]={6,8,13,17,20,22,25,28,30,35};
 int l=0,h=9,key;
 cout<<"enter key:";
 cin>>key;
-
 while(l<=h){
     int mid=(l+h)/2;
-    if(key==a[mid]){
+    if(a[mid]==key){
         cout<<"key found at "<<mid;
+        return 0;
     }
-    else if(l<a[mid]){
-        h=mid-1;
-    }
-    else{
+    else if(a[mid]<key){
         l=mid+1;
     }
+    else{
+        h=mid-1;
+    }
+
 }
 cout<<"key not found";
-    return 0;
+return 0;
 }
