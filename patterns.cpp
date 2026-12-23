@@ -37,7 +37,7 @@ for(i=0;i<=3;i++){
     */
 
 
-for(int i=0;i<=3;i++){
+/*  for(int i=0;i<=3;i++){
        for(int j=0;j<=3;j++){
         if((i+j)>=3){
             cout<<"*";
@@ -45,6 +45,17 @@ for(int i=0;i<=3;i++){
         else{
             cout<<" ";
         }
+    }
+    cout<<endl;
+}
+    */
+
+
+
+// draw a square *
+for(int i=0;i<=3;i++){
+    for(int j=0;j<=3;j++){
+        cout<<"*"<<" ";
     }
     cout<<endl;
 }
