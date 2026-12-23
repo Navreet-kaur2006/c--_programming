@@ -33,7 +33,7 @@ for(i=0;i<=3;i++){
         cout<<"*";
     }
     cout<<endl;
-}
+}  
     */
 
 
@@ -53,12 +53,41 @@ for(i=0;i<=3;i++){
 
 
 // draw a square *
-for(int i=0;i<=3;i++){
+/*for(int i=0;i<=3;i++){
     for(int j=0;j<=3;j++){
         cout<<"*"<<" ";
     }
     cout<<endl;
-}
-   
+}   */
+
+
+
+
+
+/*for(int i=0;i<5;i++){
+    for(int j=0;j<5;j++){
+        if(i>j){
+        cout<<" ";
+        }
+        else
+        cout<<"*";
+        }
+        cout<<endl;
+    } 
+   */
+   int n;
+   cout<<"enter n:";
+   cin>>n;
+   for(int i=0;i<n;i++){
+    for(int j=0;j<n-i;j++){
+       // if((i+j)>=n){
+         //   cout<<" ";
+        //}
+        //else
+        cout<<"*";
+
+    }
+    cout<<endl;
+   }
 return 0;   
-}                        
+}     
