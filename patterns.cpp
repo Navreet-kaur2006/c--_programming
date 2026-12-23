@@ -23,7 +23,7 @@ for(int i=0;i<=3;i++){                  //13 14 15 16
 
 
 // print ****  ***  **  *
-int i,j;
+/*int i,j;
 for(i=0;i<=3;i++){
     for(j=0;j<=3;j++){      //j=i if i=1,j=1 *
         if(i>j){
@@ -31,6 +31,20 @@ for(i=0;i<=3;i++){
         }
         else
         cout<<"*";
+    }
+    cout<<endl;
+}
+    */
+
+
+for(int i=0;i<=3;i++){
+       for(int j=0;j<=3;j++){
+        if((i+j)>=3){
+            cout<<"*";
+        }
+        else{
+            cout<<" ";
+        }
     }
     cout<<endl;
 }
