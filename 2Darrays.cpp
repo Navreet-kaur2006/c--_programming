@@ -50,5 +50,27 @@ for(auto& x:A){
     cout<<endl;
 }
     */
+
+
+    //WAP to calculate average of all the elements in an array
+    int A[30],n;
+    float sum=0.0,average;
+
+    cout<<"enter number of elements: "<<endl;
+    cin>>n;
+
+    cout<<"enter numbers:"<<endl;
+    for(int i=0;i<n;i++){
+        cin>>A[i];
+    }
+
+    for(int i=0;i<n;i++){
+        sum=sum+A[i];
+    }
+    cout<<"sum of elements is: "<<sum<<endl;
+
+    average=sum/2;
+    cout<<"average of all elements in an array is: "<<average;
+
     return 0;
 }
