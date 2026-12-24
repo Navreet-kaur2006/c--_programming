@@ -37,16 +37,7 @@ for(int i=0;i<2;i++){
 
 
 //using for each loop
-/*int A[2][3]={{1,2,3},{4,5,6}};
-for(auto& x:A){
-    for(auto& y:x){
-        cout<<y<<" ";
-    }
-    cout<<endl;
-}
-    */
-
-    int A[2][3]={{1,2,3},{4,5,6}};
+   /* int A[2][3]={{1,2,3},{4,5,6}};
 for(auto& x:A){
     for(auto& y:x){
         cin>>y;
@@ -58,5 +49,6 @@ for(auto& x:A){
     }
     cout<<endl;
 }
+    */
     return 0;
 }
