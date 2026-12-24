@@ -24,7 +24,7 @@ for(int i=0;i<2;i++){
    */
 
    //subtract two matrices
-   int A[2][3]={{2,5,9},{7,3,6}};
+  /* int A[2][3]={{2,5,9},{7,3,6}};
 int B[2][3]={{6,3,4},{9,5,2}};
 int C[2][3];
 for(int i=0;i<2;i++){
@@ -33,6 +33,30 @@ for(int i=0;i<2;i++){
        cout<<C[i][j]<<" ";
     }
    cout<<endl;
+}  */
+
+
+//using for each loop
+/*int A[2][3]={{1,2,3},{4,5,6}};
+for(auto& x:A){
+    for(auto& y:x){
+        cout<<y<<" ";
+    }
+    cout<<endl;
+}
+    */
+
+    int A[2][3]={{1,2,3},{4,5,6}};
+for(auto& x:A){
+    for(auto& y:x){
+        cin>>y;
+    }
+}
+    for(auto& x:A){
+    for(auto& y:x){
+        cout<<y;
+    }
+    cout<<endl;
 }
     return 0;
 }
