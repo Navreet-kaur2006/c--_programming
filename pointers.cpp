@@ -22,11 +22,17 @@ int main(){
   p=nullptr;
   */
 
-  int size;
+  /*int size;
   cout<<"enter number of elements: ";
   cin>>size;
   int A[size];
-  cout<<sizeof A<<endl;
- 
+  cout<<sizeof A<<endl;  */
+  
+  //if i want to change size afterwards
+  int *p=new int[20];
+
+  delete []p;
+
+p=new int [40];
     return 0;
 }
