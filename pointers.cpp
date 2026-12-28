@@ -38,7 +38,7 @@ p=new int [40];
 
 
 //ARITHMETIC OPERATIONS
-int A[5]={2,4,6,8,10};
+/*int A[5]={2,4,6,8,10};
 int *p=A;
 cout<<*p<<endl;      //*p=derefferencing
 
@@ -53,6 +53,21 @@ cout<<p+2<<endl;
 
 cout<<*p<<endl;
 cout<<*(p+3)<<endl;
+*/
+
+
+//using for loop
+int A[5]={2,4,6,8,10};
+int *p=A;
+cout<<p<<endl;
+for(int i=0;i<5;i++){
+  //cout<<A+i<<endl;
+  //cout<<*(p+i)<<endl;
+  //cout<<p[i]<<endl;
+  cout<<*p<<endl;
+  p++;
+}
+cout<<p<<endl;
 
     return 0;
 }
