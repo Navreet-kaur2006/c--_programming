@@ -9,5 +9,7 @@ int main(){
     y++;
 
     cout<<x;
+
+    cout<<&x<<" "<<&y;
     return 0;
 }
