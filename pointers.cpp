@@ -29,10 +29,30 @@ int main(){
   cout<<sizeof A<<endl;  */
   
   //if i want to change size afterwards
-  int *p=new int[20];
+  /*int *p=new int[20];
 
   delete []p;
 
 p=new int [40];
+*/
+
+
+//ARITHMETIC OPERATIONS
+int A[5]={2,4,6,8,10};
+int *p=A;
+cout<<*p<<endl;      //*p=derefferencing
+
+p++;
+cout<<*p<<endl;
+
+p--;
+cout<<*p<<endl;
+
+cout<<p<<endl;
+cout<<p+2<<endl;
+
+cout<<*p<<endl;
+cout<<*(p+3)<<endl;
+
     return 0;
 }
