@@ -57,7 +57,7 @@ cout<<*(p+3)<<endl;
 
 
 //using for loop
-int A[5]={2,4,6,8,10};
+/* int A[5]={2,4,6,8,10};
 int *p=A;
 cout<<p<<endl;
 for(int i=0;i<5;i++){
@@ -68,6 +68,15 @@ for(int i=0;i<5;i++){
   p++;
 }
 cout<<p<<endl;
+*/
+
+
+//DISTANCE OPERATION
+int A[5]={2,4,6,8,10};
+int *p=A,*q=&A[4];
+
+cout<<q-p<<endl;          //distance b/w two elements
+cout<<p-q;
 
     return 0;
 }
