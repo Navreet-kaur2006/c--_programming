@@ -104,7 +104,7 @@ cout<<"not a prime number";
 */
 
 
-int n,r;
+/* int n,r;
 cout<<"enter n:";
 cin>>n;
 int m=n;
@@ -123,5 +123,14 @@ if(rev==m){
 }
 else
 cout<<"not a palindrome";
+*/
+
+
+for(int i=0;i<5;i++){
+    for(int j=0;j<i;j++){
+        cout<<"*";
+    }
+    cout<<endl;
+}
     return 0;
 }
