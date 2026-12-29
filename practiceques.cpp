@@ -21,7 +21,7 @@ int main(){
     cout<<"zero";
     */
 
-  int a,b,c;
+  /*int a,b,c;
    cout<<"enter three numbers:";
    cin>>a>>b>>c;
 
@@ -31,6 +31,16 @@ int main(){
    cout<<b<<" is greater";
    else
    cout<<c<<" is greater";  
+   */
+
+   int year;
+   cout<<"enter year:";
+   cin>>year;
+
+   if(year%4==0)
+   cout<<year<<" is a leap year";
+   else
+   cout<<"not a leap year";
 
     return 0;
 }
