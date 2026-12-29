@@ -43,7 +43,7 @@ int main(){
    cout<<"not a leap year";
    */
 
-   int marks;
+   /* int marks;
    cout<<"enter marks:";
    cin>>marks;
 
@@ -57,6 +57,26 @@ int main(){
    cout<<"Grade D";
    else
    cout<<"fail";
+   */
+
+
+//LOOPS:-
+//1.) Print the multiplication table of a number.
+//2.) Find the sum of the digits of a number.
+//3.) Check whether a number is prime.
+//4.) Reverse a number and check if it's a palindrome.
+//5.) Print a right-angled triangle of stars, then a pyramid.
+
+int n;
+cout<<"enter a number:";
+cin>>n;
+
+cout<<"the multipication table for "<<n<<" is :"<<endl;
+for(int i=1;i<=10;i++){
+    cout<<n<<"*"<<i<<"="<<n*i;
+    cout<<endl;
+}
+
 
     return 0;
 }
