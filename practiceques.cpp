@@ -89,7 +89,7 @@ cout<<"sum of "<<n<<" digits is: "<<sum;
 */
 
 
-int n,count=0;
+/*int n,count=0;
 cout<<"enter n:";
 cin>>n;
 for(int i=1;i<=n;i++){
@@ -101,6 +101,27 @@ if(count==2)
 cout<<"prime number";
 else
 cout<<"not a prime number";
+*/
 
+
+int n,r;
+cout<<"enter n:";
+cin>>n;
+int m=n;
+
+int rev=0;
+
+while(n>0){
+    r=n%10;
+    n=n/10;
+    rev=rev*10+r;
+}
+cout<<"reverse of a number is: "<<rev<<endl;
+
+if(rev==m){
+    cout<<rev<<" is a palindrome";
+}
+else
+cout<<"not a palindrome";
     return 0;
 }
