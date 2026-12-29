@@ -79,14 +79,28 @@ for(int i=1;i<=10;i++){
     */
 
 
-int n,sum=0;
+/* int n,sum=0;
 cout<<"enter n:";
 cin>>n;
 for(int i=0;i<=n;i++){
     sum=sum+i;
 }
 cout<<"sum of "<<n<<" digits is: "<<sum;
+*/
 
+
+int n,count=0;
+cout<<"enter n:";
+cin>>n;
+for(int i=1;i<=n;i++){
+    if(n%i==0)
+    count++;
+}
+ 
+if(count==2)
+cout<<"prime number";
+else
+cout<<"not a prime number";
 
     return 0;
 }
