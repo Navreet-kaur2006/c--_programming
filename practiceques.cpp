@@ -33,7 +33,7 @@ int main(){
    cout<<c<<" is greater";  
    */
 
-   int year;
+  /* int year;
    cout<<"enter year:";
    cin>>year;
 
@@ -41,6 +41,22 @@ int main(){
    cout<<year<<" is a leap year";
    else
    cout<<"not a leap year";
+   */
+
+   int marks;
+   cout<<"enter marks:";
+   cin>>marks;
+
+   if(marks>85 && marks<=100)
+   cout<<"Grade A";
+   else if(marks>70 && marks<=85)
+   cout<<"Grade B";
+   else if(marks>60 && marks<=70)
+   cout<<"Grade C";
+   else if(marks>45 && marks<=60)
+   cout<<"Grade D";
+   else
+   cout<<"fail";
 
     return 0;
 }
