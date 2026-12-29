@@ -67,7 +67,7 @@ int main(){
 //4.) Reverse a number and check if it's a palindrome.
 //5.) Print a right-angled triangle of stars, then a pyramid.
 
-int n;
+/*int n;
 cout<<"enter a number:";
 cin>>n;
 
@@ -76,6 +76,16 @@ for(int i=1;i<=10;i++){
     cout<<n<<"*"<<i<<"="<<n*i;
     cout<<endl;
 }
+    */
+
+
+int n,sum=0;
+cout<<"enter n:";
+cin>>n;
+for(int i=0;i<=n;i++){
+    sum=sum+i;
+}
+cout<<"sum of "<<n<<" digits is: "<<sum;
 
 
     return 0;
