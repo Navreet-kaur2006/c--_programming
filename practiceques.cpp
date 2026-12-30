@@ -3,6 +3,7 @@
 // 2) Find the largest of three numbers.
 // 3)Check whether a year is a leap year.
 // 4) Assign a grade (A, B, C, D or Fail) based on marks.
+// 5)Find the GCD of two numbers without a built-in function
 
 #include<iostream>
 using namespace std;
@@ -58,6 +59,19 @@ int main(){
    else
    cout<<"fail";
    */
+
+   int a,b;
+   cout<<"enter two numbers:"<<endl;
+   cin>>a>>b;
+
+   while(a!=b){
+    if(a>b)
+    a=a-b;
+    else 
+    b=b-a;
+   }
+   
+   cout<<"GCD of a and b are:"<<a;
 
 
 //LOOPS:-
@@ -148,7 +162,7 @@ cout<<"not a palindrome";
 //5.)Add two 3×3 matrices.
 
 
-    int size;
+   /* int size;
     cout<<"enter size:";
     cin>>size;
 
@@ -168,6 +182,14 @@ int sum=0;
    float avg;
    avg=sum/2.0;
    cout<<"average is:"<<avg;
+   */
 
+
+  /* int A[8]={1,7,3,8,9,2,5,6};
+
+   for(int i=0;i<8;i++){
+
+   }
+   */
     return 0;
 }
