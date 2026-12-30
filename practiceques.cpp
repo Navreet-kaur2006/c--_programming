@@ -126,13 +126,48 @@ cout<<"not a palindrome";
 */
 
 
-for(int i=0;i<5;i++){
+/*for(int i=0;i<5;i++){
     for(int j=0;j<i;j++){
         cout<<"*";
     }
     cout<<endl;
 }
 
+
+    return 0;
+}
+    */
+
+
+
+//ARRAYS
+//1).Find the sum and average of the elements.
+//2.)Find the largest and second largest elements.
+//3.)Reverse an array without using a second array.
+//4.)Count how many times each element appears.
+//5.)Add two 3×3 matrices.
+
+
+    int size;
+    cout<<"enter size:";
+    cin>>size;
+
+    int A[size];
+
+    cout<<"enter elements of an array:"<<endl;
+    for(int i=0;i<size;i++){
+        cin>>A[i];
+    }
+
+int sum=0;
+   for(int i=0;i<size;i++){
+    sum=sum+A[i];
+   }
+   cout<<"sum is :"<<sum<<endl;
+
+   float avg;
+   avg=sum/2.0;
+   cout<<"average is:"<<avg;
 
     return 0;
 }
