@@ -60,7 +60,7 @@ int main(){
    cout<<"fail";
    */
 
-   int a,b;
+   /* int a,b;
    cout<<"enter two numbers:"<<endl;
    cin>>a>>b;
 
@@ -72,6 +72,7 @@ int main(){
    }
    
    cout<<"GCD of a and b are:"<<a;
+   */
 
 
 //LOOPS:-
@@ -185,11 +186,16 @@ int sum=0;
    */
 
 
-  /* int A[8]={1,7,3,8,9,2,5,6};
+  int A[8]={1,7,3,8,9,2,5,6};
+  int max=A[0];
 
    for(int i=0;i<8;i++){
-
+    if(A[i]>max){
+        max=A[i];
+    }
    }
-   */
+
+   cout<<"largest element of an array is: "<<max;
+
     return 0;
 }
