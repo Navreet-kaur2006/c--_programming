@@ -17,6 +17,6 @@ cout<<"enter your name:";
 //cin>>S;
 //cin.get(S,50);
 cin.getline(S,50);
-cout<<S;
+cout<<"welcome "<<S;
     return 0;
 }
