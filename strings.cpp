@@ -6,7 +6,17 @@ int main(){
     //char S[]={'h','e','l','l','o','\0'};
    // char S[]={65,66,67,68,'\0',69,70};
   // char *S="hello";         (warning)
-    string S="hello";
+  /*  string S="hello";
     cout<<S;
+    */
+
+
+// READING AND WRITING A STRING
+char S[50];
+cout<<"enter your name:";
+//cin>>S;
+//cin.get(S,50);
+cin.getline(S,50);
+cout<<S;
     return 0;
 }
