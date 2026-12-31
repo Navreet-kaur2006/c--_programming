@@ -16,7 +16,9 @@ char S[50];
 cout<<"enter your name:";
 //cin>>S;
 //cin.get(S,50);
-cin.getline(S,50);
+cin.getline(S,100);
 cout<<"welcome "<<S;
+
+
     return 0;
 }
