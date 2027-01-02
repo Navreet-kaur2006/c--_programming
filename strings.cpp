@@ -20,7 +20,7 @@ cin.getline(S,100);
 cout<<"welcome "<<S;
 */
 
-char S[100];
+/*char S[100];
 cout<<"enter your name:";
 cin.getline(S,100);
 cout<<"welcome "<<S<<endl;
@@ -29,6 +29,21 @@ char S2[100];
 cout<<"enter your name again:"<<endl;
 cin.getline(S2,100);
 cout<<"welcome "<<S2;
+*/
+
+
+char S[100];
+cout<<"enter your name:";
+cin.get(S,100);
+cout<<"welcome "<<S<<endl;
+
+cin.ignore();
+
+char S2[100];
+cout<<"enter your name again:"<<endl;
+cin.get(S2,100);
+cout<<"welcome "<<S2;
+
 
     return 0;
 }
