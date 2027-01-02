@@ -12,13 +12,23 @@ int main(){
 
 
 // READING AND WRITING A STRING
-char S[50];
+/*char S[50];
 cout<<"enter your name:";
 //cin>>S;
 //cin.get(S,50);
 cin.getline(S,100);
 cout<<"welcome "<<S;
+*/
 
+char S[100];
+cout<<"enter your name:";
+cin.getline(S,100);
+cout<<"welcome "<<S<<endl;
+
+char S2[100];
+cout<<"enter your name again:"<<endl;
+cin.getline(S2,100);
+cout<<"welcome "<<S2;
 
     return 0;
 }
